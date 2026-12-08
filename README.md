@@ -10,8 +10,8 @@ Duki es un artista argentino considerado una de las figuras más importantes de 
 
 Comenzó a ganar popularidad gracias a las batallas de freestyle y, con el paso del tiempo, consiguió convertirse en uno de los artistas más reconocidos del trap argentino.
 
-![Duki](Imágenes/Duki.jpg)
-![Duki](Imágenes/Duki_En_Concierto.jpg)
+![Duki](Duki.jpg)
+![Duki](Duki_En_Concierto.jpg)
 - [Wikipedia de Duki](https://es.wikipedia.org/wiki/Duki)
 - [Spotify de Duki](https://open.spotify.com/intl-es/artist/1bAftSH8umNcGZ0uyV7LMg)
 
